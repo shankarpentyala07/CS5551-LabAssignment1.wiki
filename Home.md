@@ -3,3 +3,5 @@
 
 
 ## This is first lab assignment for CS5551 Advanced Software Engineering Course!
+
+## Documentation can be found in the Documentation folder
